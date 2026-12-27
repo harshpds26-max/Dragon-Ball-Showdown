@@ -3,8 +3,8 @@
 A browser-based fighting game: Goku vs Frieza on Namek, featuring a distance-charged Kamehameha.
 
 ## How to play
-Open `dbs5.html` in any modern browser, or play the live version:  
-[https://harshpds26-max.github.io/namek-showdown/](https://harshpds26-max.github.io/namek-showdown/)
+Open `dbs5.html` in any modern browser.
+
 
 ## Controls
 - Use the on-screen / keyboard prompts shown in-game.
